@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="panel.css"></head>
+<body>
+  <header><h1>QA Lens</h1><span id="count">0 events</span></header>
+  <div id="toolbar">
+    <button id="capture">Screenshot</button>
+    <button id="exportMd">Export Markdown</button>
+    <button id="clear">Clear</button>
+  </div>
+  <ol id="timeline"></ol>
+  <dialog id="editor">
+    <canvas id="canvas"></canvas>
+    <div>
+      <button id="saveShot">Save screenshot</button>
+      <button id="closeEditor">Close</button>
+    </div>
+  </dialog>
+  <script src="panel.js" type="module"></script>
+</body></html>

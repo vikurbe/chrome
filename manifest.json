@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "QA Lens",
+  "description": "Local-first browser assistant for QA bug reporting",
+  "version": "0.1.0",
+  "permissions": ["storage", "activeTab", "tabs", "tabCapture", "downloads", "sidePanel"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_title": "QA Lens", "default_popup": "src/popup.html" },
+  "side_panel": { "default_path": "src/panel.html" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["src/content.js"],
+    "run_at": "document_start",
+    "all_frames": true
+  }]
+}

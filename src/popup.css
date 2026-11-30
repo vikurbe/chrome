@@ -1,0 +1,3 @@
+@import url('./shared.css');
+body { width: 260px; font: 14px system-ui; margin: 12px; }
+button { margin: 4px 4px 4px 0; }
